@@ -1,0 +1,61 @@
+[
+    {
+        "claim_id": "CLM-2024-001",
+        "claimant_name": "John Doe",
+        "policy_number": "POL-12345",
+        "claim_amount": 15000.0,
+        "incident_date": "2024-08-20",
+        "claim_type": "Auto Accident",
+        "description": "Rear-end collision at intersection. Vehicle sustained damage to rear bumper, trunk, and tail lights. Claimed injuries include whiplash and back pain.",
+        "supporting_documents": [
+            "police_report.pdf",
+            "medical_records.pdf",
+            "photos.zip"
+        ],
+        "status": "Open"
+    },
+    {
+        "claim_id": "CLM-2024-002",
+        "claimant_name": "Jane Smith",
+        "policy_number": "POL-67890",
+        "claim_amount": 8500.0,
+        "incident_date": "2024-08-18",
+        "claim_type": "Property Damage",
+        "description": "Storm damage to roof and windows during severe thunderstorm. Multiple tiles displaced and two windows cracked.",
+        "supporting_documents": [
+            "weather_report.pdf",
+            "repair_estimate.pdf",
+            "photos.zip"
+        ],
+        "status": "Under Review"
+    },
+    {
+        "claim_id": "CLM-2024-003",
+        "claimant_name": "Bob Johnson",
+        "policy_number": "POL-11111",
+        "claim_amount": 25000.0,
+        "incident_date": "2024-08-15",
+        "claim_type": "Auto Accident",
+        "description": "Multi-vehicle collision on highway during rush hour. Three vehicles involved, significant damage to all vehicles.",
+        "supporting_documents": [
+            "police_report.pdf",
+            "tow_receipts.pdf",
+            "medical_records.pdf"
+        ],
+        "status": "Closed"
+    },
+    {
+        "claim_id": "CLM-2024-004",
+        "claimant_name": "Alice Brown",
+        "policy_number": "POL-22222",
+        "claim_amount": 3200.0,
+        "incident_date": "2024-08-22",
+        "claim_type": "Theft",
+        "description": "Laptop and other electronics stolen from locked vehicle in parking garage. No signs of forced entry reported.",
+        "supporting_documents": [
+            "police_report.pdf",
+            "receipt_laptop.pdf"
+        ],
+        "status": "Open"
+    }
+]

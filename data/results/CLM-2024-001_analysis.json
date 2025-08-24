@@ -1,0 +1,27 @@
+{
+  "claim_id": "CLM-2024-001",
+  "risk_level": "Medium",
+  "fraud_probability": 0.6,
+  "key_findings": [
+    "The claim amount of $15,000 is significantly higher than the average claim amount for Auto Accident claims, which is typically much lower.",
+    "The claimant has a history of filing multiple claims in the past, including two paid claims within the last year, one of which was for an unrelated type of loss (Vandalism).",
+    "The supporting documents provided are limited and lack detailed information about the incident, such as witness statements or photographs taken at the scene.",
+    "There is no documented history of injuries or medical treatment prior to this claim, despite the claimed whiplash and back pain."
+  ],
+  "recommendations": [
+    "Request additional documentation from the claimant, including:",
+    "Detailed photographs of the damaged vehicle",
+    "Witness statements",
+    "Medical records showing treatment for the alleged injuries",
+    "Conduct a phone interview with the claimant to gather more information about the incident and their previous claims history.",
+    "Review the police report provided to verify the details of the accident, including any statements made by parties involved."
+  ],
+  "supporting_evidence": [
+    "The claim amount is significantly higher than the average claim amount for Auto Accident claims, which suggests potential exaggeration or misrepresentation.",
+    "The claimant's historical claims data shows a pattern of frequent filing and large claims amounts, indicating a possible fraud risk.",
+    "The lack of detailed information in the supporting documents raises suspicions about the completeness of the claim.",
+    "The absence of prior medical records and treatment for the alleged injuries is unusual and may indicate that the injuries were not as severe as claimed."
+  ],
+  "analysis_timestamp": "2025-08-24T16:56:16.891646",
+  "confidence_score": 1.0
+}
